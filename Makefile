@@ -1,12 +1,12 @@
 CC = cc -O3
-NAME = philo_bonus
+NAME = philo
 FLAGS = -Wall -Wextra -Werror
-SRC = philosopher_bonus.c philosopher_utils_bonus.c philosopher_launcher_bonus.c philosopher_semaphore_bonus.c philosopher_operations_bonus.c \
-      philosopher_monitor_routine_bonus.c philosopher_meals_monitor_bonus.c philosopher_main_bonus.c philosopher_init_bonus.c philosopher_forks_bonus.c \
-      philosopher_flow_control_bonus.c philosopher_death_handlers_bonus.c philosopher_cleanup_bonus.c philosopher_atoi_bonus.c philosopher_libft_bonus.c
+SRC = philosopher.c philosopher_utils.c philosopher_launcher.c philosopher_semaphore.c philosopher_operations.c \
+      philosopher_monitor_routine.c philosopher_meals_monitor.c philosopher_main.c philosopher_init.c philosopher_forks.c \
+      philosopher_flow_control.c philosopher_death_handlers.c philosopher_cleanup.c philosopher_atoi.c philosopher_libft.c
 
 OBJS=$(SRC:%.c=%.o)
-HEADER = philosopher_bonus.h
+HEADER = philosopher.h
 
 all: $(NAME)
 

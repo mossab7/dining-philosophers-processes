@@ -1,7 +1,7 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   philosopher_bonus.h                                :+:      :+:    :+:   */
+/*   philosopher.h                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: mbouhia <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
@@ -10,8 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef PHILOSOPHER_BONUS_H
-# define PHILOSOPHER_BONUS_H
+#ifndef PHILOSOPHER_H
+# define PHILOSOPHER_H
 
 # include <fcntl.h>
 # include <pthread.h>
